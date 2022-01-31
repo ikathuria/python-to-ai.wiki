@@ -9,7 +9,7 @@ They have the following properties:
 
 ---
 
-<img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20cheatsheet.png" width=600>
+
 
 ---
 
@@ -52,3 +52,8 @@ https://towardsdatascience.com/designing-your-neural-networks-a5e4617027ed
 
 
 -->
+
+## Different Neural Networks Cheatsheet
+<div align="center">
+<img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20cheatsheet.png" height=1000>
+</div>
