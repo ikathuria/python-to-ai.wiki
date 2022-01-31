@@ -1,2 +1,4 @@
 ## Which algorithm to use?
-<img src=".resources\ML algorithm flowchart.png" width=600>
+<div align="center">
+<img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/ML%20algorithm%20flowchart.png">
+</div>
