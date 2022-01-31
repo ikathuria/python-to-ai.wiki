@@ -26,10 +26,23 @@ This is the number of predictions you want to make. For regression tasks, this c
 - Choosing a smaller number of layers/neurons might cause the model to not be able to learn the underlying patterns in your data and thus be useless.
 
 <!--
+https://towardsdatascience.com/designing-your-neural-networks-a5e4617027ed
+## Dropout
+
+
 ## Activation Function
 
 
 ## Loss Function
+
+
+## Learning Rate
+
+
+## Early Stopping
+
+
+## Optimizers
 
 
 ## Batch Size
@@ -37,13 +50,5 @@ This is the number of predictions you want to make. For regression tasks, this c
 
 ## Number of epochs
 
-
-## Learning Rate
-
-
-## Momentum
-
-
-## Early Stopping
 
 -->
