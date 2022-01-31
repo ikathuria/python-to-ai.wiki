@@ -9,7 +9,7 @@ They have the following properties:
 
 ---
 
-<img src=".resources\neural network cheatsheet.png" width=600>
+<img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20cheatsheet.png" width=600>
 
 ---
 
