@@ -1,16 +1,16 @@
-* **[[Machine Learning]]**
-  * Supervised Learning
-    * [[Naive Bayes (Classification) | Naive Bayes]]
-    * [[Logistic Regression (Classification) | Logistic Regression]]
-    * [[Linear Regression (Regression) | Linear Regression]]
-    * [[Decision Tree (Classification & Regression) | Decision Tree]]
-  * Unsupervised Learning
+* **[[Machine Learning | Machine-Learning]]**
+  * [[Supervised Learning | Supervised-Learning]]
+    * [[Naive Bayes (Classification) | Naïve-Bayes]]
+    * [[Logistic Regression (Classification) | Logistic-Regression]]
+    * [[Linear Regression (Regression) | Linear-Regression]]
+    * [[Decision Tree (Classification & Regression) | Decision-Tree]]
+  * [[Unsupervised Learning | Unsupervised-Learning]]
     * [[K-Means (Clustering) | K-Means]]
     * [[Hierarchical (Clustering) | Hierarchical]]
-    * [[PCA (Dimension Reduction) | Principal Component Aanalysis]]
+    * [[PCA (Dimension Reduction) | Principal-Component-Aanalysis]]
 * **[[Deep Learning]]**
   * [[Multilayer Perceptron | Multilayer Perceptron]]
-  * [[Convolutional Neural Networks | Convolutional Neural Networks]]
-  * [[Recurrent Neural Networks | Recurrent Neural Networks]]
-  * [[Generative Adversarial Networks | Generative Adversarial Networks]]
+  * [[Convolutional Neural Networks | Convolutional-Neural-Networks]]
+  * [[Recurrent Neural Networks | Recurrent-Neural-Networks]]
+  * [[Generative Adversarial Networks | Generative-Adversarial-Networks]]
   * [[Autoencoders | Autoencoders]]

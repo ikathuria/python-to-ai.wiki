@@ -1,11 +1,25 @@
 # Python and Artificial Intelligence programs
 Different Python, Machine Learning, and Deep Learning programs.
 
-[[Machine Learning]]
-
-[[Deep Learning]]
+Start Learning:
+* **[[Machine Learning | Machine-Learning]]**
+  * [[Supervised Learning | Supervised-Learning]]
+    * [[Naive Bayes (Classification) | Naïve-Bayes]]
+    * [[Logistic Regression (Classification) | Logistic-Regression]]
+    * [[Linear Regression (Regression) | Linear-Regression]]
+    * [[Decision Tree (Classification & Regression) | Decision-Tree]]
+  * [[Unsupervised Learning | Unsupervised-Learning]]
+    * [[K-Means (Clustering) | K-Means]]
+    * [[Hierarchical (Clustering) | Hierarchical]]
+    * [[PCA (Dimension Reduction) | Principal-Component-Aanalysis]]
+* **[[Deep Learning]]**
+  * [[Multilayer Perceptron | Multilayer Perceptron]]
+  * [[Convolutional Neural Networks | Convolutional-Neural-Networks]]
+  * [[Recurrent Neural Networks | Recurrent-Neural-Networks]]
+  * [[Generative Adversarial Networks | Generative-Adversarial-Networks]]
+  * [[Autoencoders | Autoencoders]]
 
 ## Which algorithm to use?
 <div align="center">
-<img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/ML%20algorithm%20flowchart.png">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/ML%20algorithm%20flowchart.png">
 </div>
