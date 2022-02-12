@@ -28,4 +28,4 @@ A drugs dataset ([Kaggle](https://www.kaggle.com/pablomgomez21/drugs-a-b-c-x-y-f
 
 The dataset can be used to classify which person is on which drug. There are 5 classes of drugs – drugY, drugC, drugX, drugA, drugB.
 
-[See implementation in Jupyter Notebook](https://github.com/ikathuria/ml-algorithms/blob/main/Naïve_Bayes_Classifier/lab2.ipynb)
+[See implementation in Jupyter Notebook](https://github.com/ikathuria/python-to-ai/blob/main/Na%C3%AFve_Bayes_Classifier/Na%C3%AFve_Bayes_Classifier.ipynb)
