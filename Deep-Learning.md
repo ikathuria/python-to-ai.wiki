@@ -25,13 +25,31 @@ This is the number of predictions you want to make. For regression tasks, this c
 - Generally, 1–5 hidden layers and 1–100 neurons will serve well for most problems. You can start with this number and slowly add more layers and neurons until the model starts overfitting.
 - Choosing a smaller number of layers/neurons might cause the model to not be able to learn the underlying patterns in your data and thus be useless.
 
-<!--
-https://towardsdatascience.com/designing-your-neural-networks-a5e4617027ed
 ## Dropout
+Dropout is a regularization technique that gives you a massive performance boost for how simple the technique actually is.  
 
+All dropout does is randomly turn off a percentage of neurons at each layer, at each training step. This makes the network more robust because it can’t rely on any particular set of input neurons for making predictions. The knowledge is distributed amongst the whole network.
+
+- A good dropout rate is between 0.1 to 0.5; 0.3 for RNNs, and 0.5 for CNNs. Use larger rates for bigger layers.
+- Increasing the dropout rate decreases overfitting, and decreasing the rate is helpful to combat under-fitting.
 
 ## Activation Function
+Activation functions are used in neural networks to compute the weighted sum of input and biases, which is used to decide if a neuron can be fired or not. They can be linear or non-linear depending on the function it represents, and are used to control the outputs of neural networks.
 
+In general, the performance from using different activation functions improves in this order (from lowest → highest performing):  
+logistic → tanh → ReLU → Leaky ReLU → ELU → SELU
+
+### Output Layer Activation
+- **Regression**
+    - Regression problems don’t require activation functions for their output neurons because we want the output to take on any value.  
+    - In cases where we want output values to be bounded into a certain range, we can use tanh for [-1, 1] values and logistic function for [0, 1] values.
+    - In cases where we’re only looking for positive output, we can use softplus activation.
+
+- **Classification**
+    - Use the sigmoid activation function for binary classification to ensure the output is between 0 and 1.
+    - Use softmax for multi-class classification to ensure the output probabilities add up to 1.
+
+Detailed overview of [[Activation Functions | Activation-Functions]]
 
 ## Loss Function
 
@@ -40,9 +58,6 @@ https://towardsdatascience.com/designing-your-neural-networks-a5e4617027ed
 
 
 ## Early Stopping
-
-
-## Optimizers
 
 
 ## Batch Size
