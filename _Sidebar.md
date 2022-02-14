@@ -1,10 +1,10 @@
 * **[[Machine Learning | Machine-Learning]]**
-  * [[Supervised Learning | Supervised-Learning]]
+  * Supervised Learning
     * [[Naive Bayes (Classification) | Naïve-Bayes]]
     * [[Logistic Regression (Classification) | Logistic-Regression]]
     * [[Linear Regression (Regression) | Linear-Regression]]
     * [[Decision Tree (Classification & Regression) | Decision-Tree]]
-  * [[Unsupervised Learning | Unsupervised-Learning]]
+  * Unsupervised Learning
     * [[K-Means (Clustering) | K-Means]]
     * [[Hierarchical (Clustering) | Hierarchical]]
     * [[PCA (Dimension Reduction) | Principal-Component-Aanalysis]]
