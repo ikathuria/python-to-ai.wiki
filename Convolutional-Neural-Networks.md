@@ -5,10 +5,11 @@ The advancements in Computer Vision with Deep Learning has been constructed and 
 
 The basic CNN architecture consists of a convolutional layer followed by pooling layers and fully connected layers.
 
-<!--
 ## Architecture
+The convolutional layer is the first layer of a convolutional network. While convolutional layers can be followed by additional convolutional layers or pooling layers, the fully-connected layer is the final layer.
+
 ### Convolution Layer
-The objective of the Convolution Operation is to extract the high-level features such as edges, from the input image.
+The convolutional layer is the core building block of a CNN, and it is where the majority of computation occurs. It requires a few components, which are input data, a filter, and a feature map.  
+We also have a feature detector, also known as a kernel or a filter, which will move across the receptive fields of the image, checking if the feature is present. This process is known as a convolution.
 
 ### Pooling Layer
--->
