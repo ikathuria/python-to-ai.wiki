@@ -66,8 +66,6 @@ Detailed overview of [[Activation Functions | Activation-Functions]]
 ## Number of epochs
 
 
--->
-
 ## Different Neural Networks Cheatsheet
 <div align="center">
 <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20cheatsheet.png" height=1000>
