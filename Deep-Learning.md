@@ -51,8 +51,12 @@ logistic → tanh → ReLU → Leaky ReLU → ELU → SELU
 
 Detailed overview of [[Activation Functions | Activation-Functions]]
 
-## Loss Function
+## Loss/Cost Function
+Loss and cost functions are used interchangeable but have one key difference. A loss function is for a single training example/input. A cost function, on the other hand, is the average loss over the entire training dataset.
 
+Loss functions are minimized while training to train the neural network.
+
+Detailed overview of [[Loss Functions | Loss-Functions]]
 
 ## Learning Rate
 
