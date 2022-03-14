@@ -10,6 +10,7 @@ Start Learning:
     * [[Decision Tree (Classification & Regression) | Decision-Tree]]
   * Unsupervised Learning
     * [[K-Means (Clustering) | K-Means]]
+    * [[Hidden Markov Model (Clustering) | Hidden Markov Model]]
     * [[Hierarchical (Clustering) | Hierarchical]]
     * [[PCA (Dimension Reduction) | Principal-Component-Aanalysis]]
 * **[[Deep Learning]]**
