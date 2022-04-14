@@ -1,6 +1,7 @@
 * **[[Machine Learning | Machine-Learning]]**
   * Supervised Learning
     * [[Naive Bayes (Classification) | Naïve-Bayes]]
+    * [[K-Nearest Neighbour (Classification) | K-Nearest-Neighbour]]
     * [[Logistic Regression (Classification) | Logistic-Regression]]
     * [[Linear Regression (Regression) | Linear-Regression]]
     * [[Decision Tree (Classification & Regression) | Decision-Tree]]
