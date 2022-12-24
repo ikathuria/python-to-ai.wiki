@@ -17,6 +17,7 @@
   * [[Recurrent Neural Networks | Recurrent-Neural-Networks]]
   * [[Generative Adversarial Networks | Generative-Adversarial-Networks]]
   * [[Autoencoders | Autoencoders]]
+  * [[Activation Functions | Activation-Functions]]
 * **[[Recommender Systems]]**
   * [[Content-based RS]]
   * [[Collaborative filtering RS]]
