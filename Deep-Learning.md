@@ -9,7 +9,9 @@ They have the following properties:
 
 ---
 
-
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20architecture.png" height=400>
+</div>
 
 ---
 
@@ -27,7 +29,10 @@ They have the following properties:
     1. [L1 and L2 Regularization](#L1-and-L2-Regularization)
     2. [Dropout](#Dropout)
     3. [Early Stopping](#Early-Stopping)
-6. [Neural Networks Cheatsheet](#Neural-Networks-Cheatsheet)
+6. [Optimizers](#Optimizers)
+    1. [Gradient-Descent](#Gradient-Descent)
+    2. [Adam](#Adam)
+7. [Neural Networks Cheatsheet](#Neural-Networks-Cheatsheet)
 
 ## Parts of a neural network
 ### Input neurons
