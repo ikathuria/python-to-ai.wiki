@@ -19,13 +19,13 @@ Here, we explore the relationship between the pair of items (the user who bought
 
 ### Random Attack (BASIC)
 * Random ratings distributed around the overall mean assigned to the filler items and a prespecified rating assigned to the target item.
-* Target item is assigned the maximum (r_max)/minimum (r_min) rating in case of push/nuke.
+* Target item is assigned the maximum $(r_{max})$ / minimum $(r_{min})$ rating in case of push/nuke.
 * Minimal knowledge required but not very effective.
 
 ### Average Attack (BASIC)
 * More powerful and uses individual mean for each item rather than the global mean.
 * Each assigned rating for a filler item corresponds to the mean rating for that item.
-* Can also be used as a nuke attack by using r_min instead of r_max
+* Can also be used as a nuke attack by using $r_{min}$ instead of $r_{max}$
 * Difference between average and random attacks is in the manner in which ratings are computed for the filler items in the profile.
 
 ### Bandwagon (LOW KNOWLEDGE)
@@ -38,14 +38,14 @@ Here, we explore the relationship between the pair of items (the user who bought
 
 ### Segment (LOW KNOWLEDGE)
 * Push an item to a targeted group of users with known or easily predicted preferences.
-* Ex: Producer of a horror movie might want to get the movie recommended to viewers who have liked other horror movies.
-* Attacker determines set of segment items that are likely to be preferred by his intended target audience.
+* Ex: The producer of a horror movie might want to get the movie recommended to viewers who have liked other horror movies.
+* Attacker determines a set of segment items that are likely to be preferred by his intended target audience.
 * These items are assigned the maximum rating value together with the target item.
 * Minimum rating is given to the filler items.
 
 ### Love/Hate attack (NUKE)
-* Target item it is given the minimum rating value, r_min.
-* Ratings in the filler item set are the maximum rating value, r_max.
+* Target item is given the minimum rating value, $r_{min}$.
+* Ratings in the filler item set are the maximum rating value, $r_{max}$.
 
 ### Reverse Bandwagon (NUKE)
 * Selected items are those that tend to be rated poorly by many.
@@ -54,8 +54,8 @@ Here, we explore the relationship between the pair of items (the user who bought
 
 ### Popular (INFORMED)
 * Attack profiles are constructed using popular items from the domain under attack.
-* Rates the filler items either r_min+1 or r_min, according to whether the average rating for the item is higher or lower.
-* Can also be used for nuke attacks. Filler items either r_max or r_max-1 to the more- and less-liked selected items.
+* Rates the filler items either $r_{min}+1$ or $r_{min}$, according to whether the average rating for the item is higher or lower.
+* Can also be used for nuke attacks. Filler items either $r_{max}$ or $r_{max}-1$ to the more- and less-liked selected items.
 
 ### Probe Attack (INFORMED)
 * Obtain items and their ratings from the system itself.
@@ -65,22 +65,16 @@ Here, we explore the relationship between the pair of items (the user who bought
 
 ### Countermeasures for attacks
 * Use model-based or hybrid algorithms
-* More robust
-* Comparable accuracy
-* Less vulnerable
+    * More robust
+    * Comparable accuracy
+    * Less vulnerable
 * Increase profile injection cost
-* Captchas
-* Low-cost manual insertion
+    * Using captchas
+    * Using low-cost manual insertion
 * Use statistical attack detection methods
-* Detect groups of users who collaborate to push/nuke items
-* Monitor the development of rating for an item
-* Changes in average rating
-* Changes in rating entropy
-* Time dependant metrics (bulk ratings)
-* Use ML methods to detect fake profiles
-
-
-
-
-
-
+    * Detect groups of users who collaborate to push/nuke items
+    * Monitor the development of rating for an item
+        * Changes in average rating
+        * Changes in rating entropy
+        * Time dependant metrics (bulk ratings)
+    * Use ML methods to detect fake profiles
