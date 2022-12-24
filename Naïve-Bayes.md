@@ -2,22 +2,18 @@
 Naive Bayes methods are a set of supervised learning algorithms based on applying Bayes’ theorem with the “naive” assumption of conditional independence between every pair of features given the value of the class variable.
 
 Assumptions,
-1. Independence among features <img src="https://latex.codecogs.com/svg.image?x_i" title="x_i" /> when class is given
+1. Independence among features $x_i$ when class is given
+2. The features $x_i$ make an equal contribution to the probability of the class
+3. $P(x_1,x_2,...,x_n|y)=P(x_1|y)\times P(x_2|y)... \times P(x_n|y)$
+4. Can estimate $P(x_i|y_j)$ for all $x_i$ and $y_j$
 
-2. The features <img src="https://latex.codecogs.com/svg.image?x_i" title="x_i" /> make an equal contribution to the probability of the class
-
-3. <img src="https://latex.codecogs.com/svg.image?P(x_1,&space;x_2,&space;...,&space;x_n&space;|&space;y)=P(x_1&space;|&space;y)&space;\times&space;P(x_2&space;|&space;y)...&space;\times&space;P(x_n|y)" title="P(x_1, x_2, ..., x_n | y)=P(x_1 | y) \times P(x_2 | y)... \times P(x_n|y)" />
-
-4. Can estimate <img src="https://latex.codecogs.com/svg.image?P(x_i&space;|&space;y_j&space;)" title="P(x_i | y_j )" /> for all <img src="https://latex.codecogs.com/svg.image?x_i" title="x_i" /> and <img src="https://latex.codecogs.com/svg.image?y_j" title="y_j" />
-
-where <img src="https://latex.codecogs.com/svg.image?y" title="y" /> is the class, <img src="https://latex.codecogs.com/svg.image?x_i" title="x_i" /> are the features and <img src="https://latex.codecogs.com/svg.image?P(x_i&space;|&space;y)" title="P(x_i | y)" /> is the probability of the feature <img src="https://latex.codecogs.com/svg.image?x_i" title="x_i" /> given the class <img src="https://latex.codecogs.com/svg.image?y" title="y" />.
+where $y$ is the class, $x_i$ are the features and $P(x_i|y)$ is the probability of the feature $x_i$ given the class $y$.
 
 ### Formula
-Posterior probability <img src="https://latex.codecogs.com/svg.image?P(y&space;|&space;x_1&space;,&space;x_2&space;,&space;...,&space;x_n&space;)" title="P(y | x_1 , x_2 , ..., x_n )" /> for all values of <img src="https://latex.codecogs.com/svg.image?y" title="y" /> can be calculated using the Bayes theorem,
+Posterior probability $P(y|x_1,x_2,...,x_n)$ for all values of $y$ can be calculated using the Bayes theorem,
+$$P(y|x_1,x_2,...,x_n)=\frac{P(x_1,x_2,...,x_n|y)\times P(y)}{P(x_1,x_2,...,x_n)}$$
 
-<img src="https://latex.codecogs.com/svg.image?P(y&space;|&space;x_1,&space;x_2,&space;...,&space;x_n)&space;=&space;\frac{P(x_1,&space;x_2,&space;...,&space;x_n&space;|&space;y)&space;\times&space;P(y)}{P(x_1,&space;x_2,&space;...,&space;x_n)}" title="P(y | x_1, x_2, ..., x_n) = \frac{P(x_1, x_2, ..., x_n | y) \times P(y)}{P(x_1, x_2, ..., x_n)}" />
-
-## Step by Step Implementation
+## Step-by-Step Implementation
 A drugs dataset ([Kaggle](https://www.kaggle.com/pablomgomez21/drugs-a-b-c-x-y-for-decision-trees)) was used with the columns as,
 * Age
 * Sex
