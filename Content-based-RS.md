@@ -8,11 +8,11 @@
 * **FILTERING COMPONENT** – This module **exploits the user profile to suggest relevant items** by **matching the profile representation against that of items** to be recommended. The **result is a binary or continuous relevance judgment** (computed using some similarity metrics), the latter case resulting in a ranked list of potentially interesting items. In the above-mentioned example, the matching is realized by computing the cosine similarity between the prototype vector and the item vectors.
 
 ### Steps
-1. In order to build the profile of the active user <img src="https://latex.codecogs.com/svg.image?u_a" title="u_a" />, the training set <img src="https://latex.codecogs.com/svg.image?TR_a" title="TR_a" /> for <img src="https://latex.codecogs.com/svg.image?u_a" title="u_a" /> must be defined.
-2. <img src="https://latex.codecogs.com/svg.image?TR_a" title="TR_a" /> is a set of pairs of <img src="https://latex.codecogs.com/svg.image?<I_k, r_k>" title="<I_k, r_k>" /> where <img src="https://latex.codecogs.com/svg.image?r_k" title="r_k" /> is the rating provided for item representation <img src="https://latex.codecogs.com/svg.image?I_k" title="I_k" />.
+1. In order to build the profile of the active user $u_a$, the training set $TR_a$ for $u_a$ must be defined.
+2. $TR_a$ is a set of pairs of $\left\langle I_k, r_k \right\rangle$ where $r_k$ is the rating provided for item representation $I_k$.
 3. PROFILE LEARNER applies supervised learning algorithms to generate a predictive model – the _user profile_ – which is stored in a _profile repository_.
 4. FILTERING COMPONENT predicts whether it is likely to be of interest to the active user, by comparing features in the item representation to those in the representation of user preferences.
-5. Top-ranked items are included in a list of recommendations <img src="https://latex.codecogs.com/svg.image?L_a" title="L_a" />.
+5. Top-ranked items are included in a list of recommendations $L_a$.
 6. Feedback is gathered and saved for the generated recommendations.
 7. The learning process is performed again on the new training set and the resulting profile is adapted to the updated user interests.
 8. The iteration of the feedback-learning cycle over time allows the system to take into account the dynamic nature of user preferences.
