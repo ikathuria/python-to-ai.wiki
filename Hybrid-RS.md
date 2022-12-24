@@ -1,0 +1,155 @@
+* **Collaborative**: "Tell me what's popular among my peers"
+* **Content‐based**: "Show me more of the same what I've liked"
+* **Knowledge‐based**: "Tell me what fits based on my needs"
+* **Hybrid systems**: combinations of various inputs and/or composition of a different mechanism.
+* All three base techniques are naturally incorporated by a good sales assistant (at different stages of the sales act) but have their shortcomings like cold start problems
+* Idea of crossing two (or more) species/implementations
+    * hybrida [Latin]: denotes an object made by combining two different elements
+    * Avoid some of the shortcomings
+    * Reach desirable properties not (or only inconsistently) present in parent individuals
+
+**Types of hybridization designs**
+1. [Monolithic exploiting different features](#Monolithic)
+    1. [Feature Combination](#Feature-Combination)
+    2. [Feature Augmentation](#Feature-Augmentation)
+2. [Parallel use of several systems](#Parallelized)
+    1. [Weighted](#Weighted)
+    2. [Switching](#Switching)
+    3. [Mixed](#Mixed)
+3. [Pipelined invocation of different systems](#Pipelined)
+    1. [Cascade](#)
+    2. [Meta-level](#Meta-level)
+
+# Monolithic
+* Consists of only a single recommendation component
+* Integrates multiple recommendation algorithms and combines multiple feature/knowledge sources as input data
+
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/monolithic%20hybridization.png">
+</div>
+
+## Feature Combination
+* Social/ Collaborative features: movies liked by the user
+* Content features: movie1 is comedy, movie2 is drama
+* Hybrid features: user like many movies that are comedies
+* Predict similar users to Alice based on
+  * Pure collaborative
+    * User1 and User2 are similar to Alice
+  * Feature combination
+    * User2 behaves in very intermediate manners
+    * User1 and Alice are similar
+
+
+<table>
+<tr><th> User ratings </th><th> Item Descriptions </th><th> Hybrid RS features </th></tr>
+<tr><td>
+
+| User | Item1 | Item2 | Item3 | Item4 | Item5 |
+|------|-------|-------|-------|-------|-------|
+|Alice |       | 1     |       | 1     |       |
+|User1 |       | 1     | 1     |       | 1     |
+|User2 | 1     | 1     |       |       | 1     |
+|User3 | 1     |       | 1     |       |       |
+|User4 |       |       |       |       | 1     |
+
+</td><td>
+
+| Item | Genre |
+|------|-------|
+|item1 |romance|
+|item2 |mystery|
+|item3 |mystery|
+|item4 |mystery|
+|item5 |fiction|
+
+</td><td>
+
+| Feature                       | Alice | User1 | User2 | User3 | User4 |
+|-------------------------------|-------|-------|-------|-------|-------|
+| User likes many mystery books | true  | true  |       |       |       |
+| User likes some mystery books |       |       | true  | true  |       |
+| User likes many romance books |       |       |       |       |       |
+| User likes some romance books |       |       | true  | true  |       |
+| User likes many fiction books |       |       |       |       |       |
+| User likes some fiction books |       | true  | true  |       | true  |
+
+</td></tr> </table>
+
+## Feature Augmentation
+* Seek to have the contributing recommender produce some features that augment the knowledge source used by the primary recommender
+* Ex: content boosted collaborative filtering
+  * Content-based algorithm trained on the user profile: Which items does the user likes or dislikes
+  * Collaborative algorithm retrieves recommendation items from similar users
+  * Recommendations are rated by the content-based classifier and those ratings are used to augment the user profile, thus filling more ratings
+  * Collaborative recommendation process is performed again with a new profile
+
+# Parallelized
+The output of several existing implementations combined to generate final recommendations
+1. Weighted: weights can be learned dynamically
+2. Switching: an extreme case of dynamic weighting
+3. Mixed: output of all RS presented side by side to the user
+
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/parallelized%20hybridization.png">
+</div>
+
+## Weighted
+* Combines recommendation of two or more RS by computing the weighted sum of their scores.
+* Given $n$ different recommenders $rec_k$ and their associated weights $\beta_k$, the final recommendation for item $i$ and user $u$
+
+$$ rec_{weighted}(u,i)=\sum_{k=1}^{n} {β_k \times rec_k(u,i)},  where \sum_{k=1}^{n} {β_k}=1 $$
+
+* Deriving weights
+  * Empirical bootstrapping
+    * Historic data is needed
+    * Compute different weightings
+    * Decide which one does best
+  * Dynamic adjustments of weights
+    * Start with for instance uniform weight distribution
+    * For each user adopt weights to minimize the error of prediction
+    * Minimize MAE to update weights
+* Recommenders need to assign comparable scores over all users and items
+  * Scores generated by different recommenders for the same items should not be high variance
+  * Some score transformations could be necessary
+* Stable weights require several user ratings
+
+## Switching
+* Requires a mediator that decides which recommender should be used in a specific situation, depending on user profiles and the quality of recommendation results.
+* A special case of dynamic weights (all except one beta is 0)
+* Ex:
+  * Overcome cold start for new users, knowledge-based used first then collaborative
+  * Overcome cold start for a new item, content based used first then collaborative
+
+## Mixed
+* Combine results of different RS at the level of user interface
+* Results of different techniques presented together
+* Recommendation result for user and item is the set of tuples for each of its constitution recommenders
+
+# Pipelined
+* Several hybridization recommenders sequentially build on each other before the final one produces a recommendation for the user
+* Pipelined hybrids differ according to the type of output they generate for the next recommender
+  * **Cascade**: preceding component delivers a recommendation list to subsequent
+  * **Meta-level**: preceding component pre-process input data to build a model for subsequent
+
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/pipelined%20hybridization.png">
+</div>
+
+## Cascade
+* Refinement of recommendation lists
+* Successors recommendations are restricted by predecessor
+* Subsequent recommender may not introduce additional items
+* Produces precise result
+* Recommendation list is continually reduced
+* Chance that no recommendation is made
+  * It should be combined with switching to generate enough recommendation
+* First recommender can only make a recommendation list
+* Subsequent recommender assigns score or excludes an item
+
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/pipelinedHRS-ex1.png">
+</div>
+
+## Meta-level
+* Successor exploits a model delta built by predecessor
+* One recommender build a user model that is exploited by the principal recommender to make a prediction
