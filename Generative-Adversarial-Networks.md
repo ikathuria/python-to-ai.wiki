@@ -7,34 +7,37 @@ Generative Adversarial Networks (GANs) are a powerful class of neural networks t
 
 ### Why were GANs developed in the first place?
 * It has been noticed most of the mainstream neural nets can be easily fooled into misclassifying things by adding only a small amount of noise into the original data. 
-* Surprisingly, the model after adding noise has higher confidence in the wrong prediction than when it predicted correctly. 
-* The reason for such adversary is that most machine learning models learn from a limited amount of data, which is a huge drawback, as it is prone to overfitting. 
-* Also, the mapping between the input and the output is almost linear. Although, it may seem that the boundaries of separation between the various classes are linear, but in reality, they are composed of linearities and even a small change in a point in the feature space might lead to the misclassification of data.
+* Surprisingly, the model after adding noise has higher confidence in the wrong prediction than when it is predicted correctly. 
+* The reason for such an adversary is that most machine learning models learn from a limited amount of data, which is a huge drawback, as it is prone to overfitting. 
+* Also, the mapping between the input and the output is almost linear. Although it may seem that the boundaries of separation between the various classes are linear, in reality, they are composed of linearities and even a small change in a point in the feature space might lead to the misclassification of data.
 
+## Table of Contents
 1. [Architecture](#Architecture)  
-1.1. [Discriminator](#Discriminator)  
-1.2. [Generator](#Generator)  
+    1. [Discriminator](#Discriminator)  
+    2. [Generator](#Generator)  
 2. [Types of GAN](#Types-of-GAN)  
-2.1. [Vanilla GAN](#Vanilla-GAN)  
-2.2. [Conditional GAN - CGAN](#Conditional-GAN---CGAN)  
-2.3. [Deep Convolutional GAN - DCGAN](#Deep-Convolutional-GAN---DCGAN)  
+    1. [Vanilla GAN](#Vanilla-GAN)  
+    2. [Conditional GAN - CGAN](#Conditional-GAN---CGAN)  
+    3. [Deep Convolutional GAN - DCGAN](#Deep-Convolutional-GAN---DCGAN)  
 
 ## Architecture
 In GANs, there is a generator and a discriminator. The Generator and the Discriminator are both Neural Networks and they both run in competition with each other in the training phase. The steps are repeated several times and in this, the Generator and Discriminator get better and better in their respective jobs after each repetition.
 
-<img src="">
-
-### Discriminator
-> The Discriminator tries to distinguish between the real and generated samples. It decides whether each instance of data that it reviews belongs to the actual training dataset or not.
-* Initially, the Discriminator is trained while the Generator is idle.
-* In this phase, the network is only forward propagated and no back-propagation is done.
-* The Discriminator is trained on real data for n epochs and sees if it can correctly predict them as real.
-* Also, in this phase, the Discriminator is also trained on the fake generated data from the Generator and see if it can correctly predict them as fake.
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/GAN%20Architecture.png">
+</div>
 
 ### Generator
 > The Generator generates new data samples (be it an image, audio, etc.) and tries to fool the Discriminator.
 * After the Discriminator has completed training, the Generator is trained while the Discriminator is idle.
 * Since the Discriminator is trained by the generated fake data of the Generator, we can get its predictions and use the results for training the Generator and get better from the previous state to try and fool the Discriminator.
+
+### Discriminator
+> The Discriminator tries to distinguish between the real and generated samples. It decides whether each instance of data that it reviews belong to the actual training dataset or not.
+* Initially, the Discriminator is trained while the Generator is idle.
+* In this phase, the network is only forward propagated and no back-propagation is done.
+* The Discriminator is trained on real data for n epochs and sees if it can correctly predict them as real.
+* Also, in this phase, the Discriminator is also trained on the fake generated data from the Generator and see if it can correctly predict them as fake.
 
 ## Types of GAN
 ### Vanilla GAN
@@ -48,7 +51,7 @@ In GANs, there is a generator and a discriminator. The Generator and the Discrim
 * Labels are also put into the input to the Discriminator in order for the Discriminator to help distinguish the real data from the fake generated data.
 
 ### Deep Convolutional GAN - DCGAN
-* DCGAN is one of the most popular also the most successful implementation of GAN.
+* DCGAN is one of the most popular and also the most successful implementations of GAN.
 * It is composed of ConvNets in place of multi-layer perceptrons.
 * The ConvNets are implemented without max pooling, which is in fact replaced by a convolutional stride.
 * Also, the layers are not fully connected.
