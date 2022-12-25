@@ -1,5 +1,5 @@
 ## Overview
-> Autoencoders (AE) are a specific type of feedforward neural network where the input is the same as the output.
+Autoencoders (AE) are a specific type of feedforward neural network where the input is the same as the output.
 
 Autoencoders compress the input into a lower-dimensional _code_ and then reconstruct the output from this representation. The code is a compact “summary” or “compression” of the input, also called the latent-space representation.
 
