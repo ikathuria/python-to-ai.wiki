@@ -2,6 +2,12 @@ Recommender Systems (RS) are software tools and techniques that provide suggesti
 
 There are recommendation techniques that are knowledge poor, i.e., they use very simple and essential data, such as user ratings/evaluations for items.
 
+## Table of Contents
+1. [Fundamental Terms](#Fundamental-Terms)
+2. [Types of RS](#Types-of-RS)
+3. [Functions of RS](#FFunctions-of-RS)
+4. [Issues with recommender systems](#Issues-with-recommender-systems)
+
 ## Fundamental Terms
 * **Items, _i_.** Objects that are recommended. Users will always incur in a cost, which includes the cognitive cost of searching for the item and the real monetary cost eventually paid for the item.
     * low complexity and value are news, Web pages, books, CDs, movies, etc.
