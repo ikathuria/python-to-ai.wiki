@@ -7,6 +7,7 @@ An RNN includes the ability to maintain internal memory with feedback and theref
 * Time series data point requires knowledge of data points around it. For example, videos, speech, etc.
 * Feed forward networks can't consider previous inputs.
 
+## Table of Contents
 1. [Architecture](#Architecture)  
 2. [Long Short Term Memory](#Long-Short-Term-Memory)  
 
