@@ -7,14 +7,7 @@ They have the following properties:
 
 3. The first layer of this architecture is often named the **input layer** which accepts the inputs, the last layer is named the **output layer** which produces the output and every other layer between the input and output layer is named the **hidden layer**.
 
----
-
-<div align="center">
-  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20architecture.png" height=400>
-</div>
-
----
-
+## Table of Contents
 1. [Parts of a neural network](#Parts-of-a-neural-network)
     1. [Input neurons](#Input-neurons)
     2. [Output neurons](#Output-neurons)
@@ -35,6 +28,11 @@ They have the following properties:
 7. [Neural Networks Cheatsheet](#Neural-Networks-Cheatsheet)
 
 ## Parts of a neural network
+
+<div align="center">
+  <img src="https://github.com/ikathuria/python-to-ai/blob/main/.resources/neural%20network%20architecture.png" height=400>
+</div>
+
 ### Input neurons
 This is the number of features your neural network uses to make its predictions.
 
