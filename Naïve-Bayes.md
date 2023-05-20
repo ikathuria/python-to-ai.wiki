@@ -18,9 +18,9 @@ A drugs dataset ([Kaggle](https://www.kaggle.com/pablomgomez21/drugs-a-b-c-x-y-f
 * Age
 * Sex
 * BP
-* Cholestrol
+* Cholesterol
 * Na_to_K
-* Drug class (y – dependant variable)
+* Drug class (y – dependent variable)
 
 The dataset can be used to classify which person is on which drug. There are 5 classes of drugs – drugY, drugC, drugX, drugA, drugB.
 
